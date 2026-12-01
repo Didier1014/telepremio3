@@ -1,5 +1,8 @@
 {
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  ],
+  "env": {
+    "CHECKOUT_URL": "https://mozquantumpay-official.fly.dev/checkout/e23a5832-b108-4cc0-aa8c-738d8f8a7409"
+  }
 }
