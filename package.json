@@ -10,5 +10,8 @@
   },
   "dependencies": {
     "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
   }
 }
