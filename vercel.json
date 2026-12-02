@@ -2,6 +2,11 @@
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],
+  "build": {
+    "command": "npm run build",
+    "outputDirectory": "dist",
+    "dist": { "browser": "dist" }
+  },
   "env": {
     "CHECKOUT_URL": "https://mozquantumpay-official.fly.dev/checkout/e23a5832-b108-4cc0-aa8c-738d8f8a7409"
   }
